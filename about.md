@@ -17,7 +17,7 @@ I work across theory and practice. I contributed work on chain-of-thought prompt
 **Human signal construction:** Methods and systems for eliciting, structuring, and validating human signals used to train and evaluate models. This includes work on chain-of-thought prompting and reasoning decomposition, as well as research on annotation pipelines, red teaming, and aligning ranking systems (e.g., social media feeds) with users’ articulated values.
 
 ### News & Engagement
-
+- **Sept 2026:** Instructor for [Introduction to AI Safety (CS120)](https://stanford-cs120.github.io/fall2026/); course note and materials available.
 - **Apr 2026:** Featured in *The Atlantic*: [*The Strange Origin of AI’s ‘Reasoning’ Abilities*](https://www.theatlantic.com/technology/2026/04/4chan-ai-dungeon-thinking-reasoning/686794/?gift=0eg_N5wf_UNSiF4sMBbZ4StD-I2TBN1LxAzadN65nOE&utm_source=copy-link&utm_medium=social&utm_campaign=share).
 - **Apr 2026:** Coauthor on [Value Alignment of Social Media Ranking Algorithms](https://dl.acm.org/doi/full/10.1145/3772318.3791281) (**CHI 2026**), a generalizable method for aligning social media feeds to users’ values, showing with 400+ users that value-driven rankings produce meaningfully aligned feeds using their own X/Twitter data.
 - **Sept 2025:** Invited talk at *Building an Aligned AI Future* (Fifty Years @ Stanford): [event](https://luma.com/d1wxjy6s?tk=KM9dGC).
@@ -31,7 +31,7 @@ I work across theory and practice. I contributed work on chain-of-thought prompt
 
 - **Stanford University 2022-present:** PhD student in Computer Science working on scalable oversight, AI evaluation, and alignment.
   - [EDGE fellow](https://vpge.stanford.edu/fellowships-funding/vpge-fellowships/edge-doctoral-fellowship-program) and recipient of a three-year [SGF fellowship](https://vpge.stanford.edu/fellowships-funding/sgf).
-  - Instructor for [CS221 2025](https://stanford-cs221.github.io/spring2025/) and [2026](https://stanford-cs221.github.io/spring2026/): teaching principles and techniques of artificial intelligence.
+  - Instructor for [Introduction to AI Safety](https://stanford-cs120.github.io/fall2026/) (Autumn 2026) and [Principles and Techniques of Artificial Intelligence](https://stanford-cs221.github.io/spring2026/) (Spring 2025 & 2026).
 - **University of Illinois Urbana-Champaign 2020-2022:** MS in Computer Science, with work on metric elicitation and evaluation systems. [GEM fellowship](https://www.gemfellowship.org/gem-fellowship-program/) recipient. 
 - **University of Chicago 2016-2020:** BS in Computational & Applied Mathematics. [Jackie Robinson scholarship](https://jackierobinson.org/scholarship/) recipient. 
 - **Google 2022:** Industry experience in ads welfare optimization.
