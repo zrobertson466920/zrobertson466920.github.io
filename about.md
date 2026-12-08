@@ -51,7 +51,7 @@ _Last updated: December 2026._
 
 ### Selected Publications and Scholarly Writing
 
-1. **Zachary Robertson**. [AI Safety: How Would We Know? Optimization, Evidence, and Assurance](https://stanford-cs120.github.io/fall2026/reader/an-introduction-to-ai-safety.pdf). CS120 Course Reader, Stanford University, 2026.
+1. **Zachary Robertson**. [AI Safety: How Would We Know? Optimization, Evidence, and Assurance](https://arxiv.org/abs/2612.11547). 2026. [Stanford CS 120 course reader (PDF)](https://stanford-cs120.github.io/fall2026/reader/an-introduction-to-ai-safety.pdf).
 2. **Zachary Robertson** and Sanmi Koyejo. [Let's Measure Information Step-by-Step: AI-Based Evaluation Beyond Vibes](https://openreview.net/forum?id=i7T1tFvFQM). TMLR, 2026.
 3. Farnaz Jahanbakhsh, Dora Zhao, Tiziano Piccardi, **Zachary Robertson**, Ziv Epstein, Sanmi Koyejo, and Michael S. Bernstein. [Value Alignment of Social Media Ranking Algorithms](https://dl.acm.org/doi/full/10.1145/3772318.3791281). ACM CHI, 2026.
 4. Olawale Salaudeen, Anka Reuel, Ahmed Ahmed, Suhana Bedi, **Zachary Robertson**, Sudharsan Sundar, Ben Domingue, Angelina Wang, and Sanmi Koyejo. [Measurement to Meaning: A Validity-Centered Framework for AI Evaluation](https://arxiv.org/abs/2505.10573). arXiv:2505.10573, 2025.
